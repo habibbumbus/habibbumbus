@@ -1,8 +1,8 @@
-# Hi, I'm Disara
+# Hi, I'm Disara.
 
 **Electrical engineering · University of Waterloo**
 
-My projects explore how machine learning can make sense of signals and video.
+My projects explore how machine learning can make sense of signals and video. I also enjoy continuously learning and improving. 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/disara-kodisinghe) · [Browse my repositories](https://github.com/habibbumbus?tab=repositories)
 
